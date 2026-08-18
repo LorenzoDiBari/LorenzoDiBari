@@ -37,7 +37,7 @@ console that gates which feature modules each deployment may run.
 - Licensing over HTTP with HMAC-signed requests, a last-known-good cache, and per-installation
   rate limiting — a network blip must never brick a customer's installation.
 
-### 📞 Filo — config-driven telecom CRM
+### 📞 Filo — config-driven telecom CRM *(designed and built at Glik)*
 *Java 21 · Spring Boot 3.5 · React 19 · Vite · Capacitor · PostgreSQL 17 + pgvector · ~11.6k LOC Java + ~30k LOC TS/TSX*
 
 An installable PWA (wrapped with Capacitor for native iOS/Android) over a Spring Boot backend.
