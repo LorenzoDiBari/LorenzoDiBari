@@ -1,6 +1,6 @@
 # Lorenzo Di Bari
 
-**Full-stack developer — Rust · Angular · PostgreSQL**
+**Full-stack developer — Rust · Angular · PostgreSQL**<br>
 Padua, Italy 🇮🇹 · Building production systems for telecom, public safety and events
 
 ---
@@ -96,10 +96,10 @@ The invariants I hold code to — these are enforced in review, not aspirational
 
 ## Stack
 
-**Languages** Rust · TypeScript · Java · Python · C# · SQL · Kotlin
-**Backend** Axum · sqlx · Spring Boot · FastAPI · .NET
-**Frontend** Angular 21 · React 19 · Tailwind · Capacitor · Tauri 2
-**Data** PostgreSQL · pgvector · BigQuery · Flyway
+**Languages** Rust · TypeScript · Java · Python · C# · SQL · Kotlin<br>
+**Backend** Axum · sqlx · Spring Boot · FastAPI · .NET<br>
+**Frontend** Angular 21 · React 19 · Tailwind · Capacitor · Tauri 2<br>
+**Data** PostgreSQL · pgvector · BigQuery · Flyway<br>
 **Infra & ML** Docker · Cloud Run · Caddy · ROS2 · ONNX Runtime · llama.cpp
 
 ---
