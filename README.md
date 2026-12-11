@@ -121,7 +121,7 @@ Otherwise: building PCs, Raspberry Pi projects, photography, hiking and cycling.
 
 ## Reach me
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Lorenzo%20Di%20Bari-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/lorenzo-di-bari-303746349/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Lorenzo%20Di%20Bari-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/lorenzo-di-bari/)
 [![Email](https://img.shields.io/badge/Email-lorenzo.dibari%40outlook.it-EA4335?style=flat-square&logo=maildotru&logoColor=white)](mailto:lorenzo.dibari@outlook.it)
 
 *Italian (native) · English B2, Cambridge certified · Spanish A2*
